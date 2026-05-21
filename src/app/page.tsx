@@ -6,7 +6,7 @@ import NavbarLayoutFloatingOverlay from "@/components/navbar/NavbarLayoutFloatin
 import HeroSplitDoubleCarousel from "@/components/sections/hero/HeroSplitDoubleCarousel";
 import FeatureBento from "@/components/sections/feature/FeatureBento";
 import FeatureCardTwentySix from "@/components/sections/feature/FeatureCardTwentySix";
-import ContactCTA from "@/components/sections/contact/ContactCTA";
+import ContactCenter from "@/components/sections/contact/ContactCenter";
 import FooterBase from "@/components/sections/footer/FooterBase";
 import TestimonialCardFifteen from "@/components/sections/testimonial/TestimonialCardFifteen";
 import { Sparkles, Search, ArrowUpRight } from "lucide-react";
@@ -111,13 +111,12 @@ export default function WebAgency2Page() {
             />
         </div>
         <div id="contact">
-          <ContactCTA
+          <ContactCenter
             tag="Inquiry"
             title="Define Your Digital Strategy"
-            description="Request a professional consultation with our leadership team."
+            description="Request a professional consultation with our leadership team. We are ready to help scale your business."
             background={{ variant: "rotated-rays-static" }}
-            buttons={[{ text: "Initiate Consultation", href: "#contact" }]}
-            buttonAnimation="blur-reveal"
+            buttonText="Submit Inquiry"
             useInvertedBackground={true}
           />
         </div>
